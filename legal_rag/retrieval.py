@@ -131,12 +131,17 @@ class Retriever:
             for h in hits[:limit]
         ]
 
-    def _rerank(self, question: str, hits: Sequence[dict]) -> list[dict]:
+    def rerank(self, question: str, hits: Sequence[dict]) -> list[dict]:
+        """Order the results of several searches by relevance to one question."""
+        question = expand(question, detect_language(question))
+        return self._rerank(question, best_per_chunk(hits), "matched_text")
+
+    def _rerank(self, question: str, hits: Sequence[dict], field: str = "text") -> list[dict]:
         if self.reranker is None:
             raise ValueError("Mode 'rerank' needs a reranker")
         if not hits:
             return []
-        texts = [f"{hit['article_title']}\n{hit['text']}" for hit in hits]
+        texts = [f"{hit['article_title']}\n{hit[field]}" for hit in hits]
         scored = zip(self.reranker.scores(question, texts), hits, strict=True)
         ordered = sorted(scored, key=lambda pair: -pair[0])
         return [{**hit, "score": score} for score, hit in ordered]

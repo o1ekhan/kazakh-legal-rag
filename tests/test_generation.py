@@ -54,6 +54,13 @@ def test_unsupported_answers_are_refused(reply):
     assert answer.text == "В найденных статьях нет ответа на этот вопрос."
 
 
+@pytest.mark.parametrize("marker", ["【1】", "【1†L2-L5】", " [1]"])
+def test_citation_brackets_of_different_models_are_understood(marker):
+    answer = answer_question(FakeLLM(f"Верно{marker}."), "Вопрос?", [hit("1")])
+    assert answer.text == "Верно (Трудовой кодекс РК, ст. 1, п. 1)."
+    assert not answer.refused
+
+
 def test_unknown_source_number_is_removed():
     answer = answer_question(FakeLLM("Верно [1]. Неверно [9]."), "Вопрос?", [hit("1")])
     assert answer.text == "Верно (Трудовой кодекс РК, ст. 1, п. 1). Неверно."

@@ -16,7 +16,8 @@ from legal_rag.passages import reference
 
 NOT_FOUND = "NOT_FOUND"
 MAX_SOURCE_CHARS = 4000
-CITATION = re.compile(r"\s*\[(\d+(?:\s*,\s*\d+)*)\]")
+# Some models (gpt-oss) write 【1】 or 【1†L2-L5】 instead of [1].
+CITATION = re.compile(r"\s*[\[【](\d+(?:\s*,\s*\d+)*)(?:†[^\]】]*)?[\]】]")
 REFUSAL = {
     "ru": "В найденных статьях нет ответа на этот вопрос.",
     "kk": "Табылған баптарда бұл сұраққа жауап жоқ.",

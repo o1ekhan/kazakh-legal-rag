@@ -16,7 +16,12 @@ from langgraph.graph import END, START, StateGraph
 from legal_rag.generation import LLM, Answer, answer_question, build_prompt
 from legal_rag.language import detect_language
 from legal_rag.rag import SOURCES_PER_ANSWER
-from legal_rag.retrieval import CODE_KEYS, Retriever, reciprocal_rank_fusion
+from legal_rag.retrieval import (
+    CODE_KEYS,
+    RERANK_CANDIDATES,
+    Retriever,
+    reciprocal_rank_fusion,
+)
 
 MAX_SEARCHES = 2
 CODES_HELP = """labour — Трудовой кодекс (работа, отпуск, зарплата, увольнение)
@@ -91,15 +96,24 @@ class LegalAgent:
     def _retrieve(self, state: State) -> State:
         # The original wording is searched too: a bad rewrite must not lose good results.
         language = detect_language(state["question"])
+        rerank = self.mode == "rerank"
         rankings = [
-            self.retriever.search(query, 20, state["codes"], language, self.mode)
+            self.retriever.search(
+                query, RERANK_CANDIDATES, state["codes"], language, "hybrid" if rerank else self.mode
+            )
             for query in dict.fromkeys((state["query"], state["question"]))
         ]
         if state["hits"]:
             rankings.append(state["hits"])
+        if rerank:
+            # Fusing by rank would let a paragraph that is mediocre in both lists
+            # push out the best one of a single list.
+            hits = self.retriever.rerank(state["question"], [h for r in rankings for h in r])
+        else:
+            hits = reciprocal_rank_fusion(rankings)
         codes = ", ".join(state["codes"]) or "all codes"
         return {
-            "hits": reciprocal_rank_fusion(rankings)[:SOURCES_PER_ANSWER],
+            "hits": hits[:SOURCES_PER_ANSWER],
             "searches": state["searches"] + 1,
             "steps": [*state["steps"], f"{state['query']} ({codes})"],
         }

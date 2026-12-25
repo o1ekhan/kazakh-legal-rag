@@ -139,6 +139,14 @@ def test_rerank_mode_reorders():
     assert reranked[0]["score"] == 1.0
 
 
+def test_rerank_merges_results_of_several_searches():
+    retriever, _ = make(("tax:ru:3:1", "tax:ru:4:1"))
+    hits = retriever.search("период", mode="dense", codes=["tax"])
+    merged = retriever.rerank("период", [*hits, *hits])
+    assert [h["article_number"] for h in merged] == ["4", "3"]
+    assert merged[0]["text"] == retriever.chunks["tax:ru:4:1"]["text"]
+
+
 def test_unknown_mode():
     with pytest.raises(ValueError):
         make()[0].search("x", mode="magic")

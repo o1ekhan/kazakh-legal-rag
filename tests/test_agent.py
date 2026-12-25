@@ -54,6 +54,22 @@ def test_rewritten_query_and_code_are_used():
     assert state["searches"] == 1
 
 
+def test_rerank_mode_orders_both_searches_by_the_original_question():
+    class RerankingRetriever(FakeRetriever):
+        def rerank(self, question, hits):
+            assert question == "Вопрос?"
+            unique = {h["chunk_id"]: h for h in hits}.values()
+            return sorted(unique, key=lambda h: h["article_number"] != "56")
+
+    # Article 56 leads one list only; the others are present in both.
+    others = [hit(str(n)) for n in range(1, 11)]
+    retriever = RerankingRetriever({"запрос": others, "Вопрос?": [hit("56"), *others]})
+    llm = ScriptedLLM({"query": "запрос", "codes": []}, {"sufficient": True}, "Ответ [1].")
+    state = LegalAgent(retriever, llm, "rerank").run("Вопрос?")
+    assert state["hits"][0]["article_number"] == "56"
+    assert len(state["hits"]) == 6
+
+
 def test_weak_context_triggers_one_more_search_that_keeps_earlier_hits():
     retriever = FakeRetriever({"первый": [hit("1")], "второй": [hit("88")]})
     llm = ScriptedLLM(
