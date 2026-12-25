@@ -26,3 +26,10 @@ RAG-ассистент по законодательству РК с ответ�
   один логический commit (conventional commits) → остановись и покажи итог
   (что сделано, цифры, что дальше).
 - Не переходи к следующему этапу без моего «ок».
+
+## Команды (PowerShell, из корня проекта)
+
+- Окружение: `py -3.12 -m venv .venv`, затем `.venv\Scripts\python.exe -m pip install -e ".[dev]"`
+- Тесты: `.venv\Scripts\python.exe -m pytest -q`
+- Скачать акты в data/raw (только если их нет в кэше): `.venv\Scripts\python.exe -X utf8 -m legal_rag.fetch`
+- Собрать корпус и показать статистику: `.venv\Scripts\python.exe -X utf8 -m legal_rag.corpus`
