@@ -29,7 +29,10 @@ RAG-ассистент по законодательству РК с ответ�
 
 ## Команды (PowerShell, из корня проекта)
 
-- Окружение: `py -3.12 -m venv .venv`, затем `.venv\Scripts\python.exe -m pip install -e ".[dev]"`
+- Окружение: `py -3.12 -m venv .venv`, затем PyTorch с CUDA
+  `.venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cu126`
+  (без видеокарты этот шаг пропустить), затем `.venv\Scripts\python.exe -m pip install -e ".[dev]"`
 - Тесты: `.venv\Scripts\python.exe -m pytest -q`
 - Скачать акты в data/raw (только если их нет в кэше): `.venv\Scripts\python.exe -X utf8 -m legal_rag.fetch`
 - Собрать корпус и показать статистику: `.venv\Scripts\python.exe -X utf8 -m legal_rag.corpus`
+- Синхронизировать коллекцию Zilliz с корпусом: `.venv\Scripts\python.exe -X utf8 -m legal_rag.index`
