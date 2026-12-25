@@ -37,3 +37,8 @@ RAG-ассистент по законодательству РК с ответ�
 - Собрать корпус и показать статистику: `.venv\Scripts\python.exe -X utf8 -m legal_rag.corpus`
 - Синхронизировать коллекцию Zilliz с корпусом: `.venv\Scripts\python.exe -X utf8 -m legal_rag.index`
 - Поиск из консоли: `.venv\Scripts\python.exe -X utf8 -m legal_rag.search "вопрос" --mode all`
+- Интерфейс: `.venv\Scripts\python.exe -X utf8 -m streamlit run streamlit_app.py`
+- Проверка разметки: `.venv\Scripts\python.exe -X utf8 -m legal_rag.review export` или `import`
+- Метрики поиска: `.venv\Scripts\python.exe -X utf8 -m legal_rag.evaluate`
+- Метрики ответов (вызывает платный LLM): `.venv\Scripts\python.exe -X utf8 -m legal_rag.evaluate_answers`
+- Обновить версии: `.venv\Scripts\python.exe -m pip freeze --exclude-editable` в requirements.txt, у torch убрать `+cu126`
