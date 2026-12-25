@@ -36,3 +36,4 @@ RAG-ассистент по законодательству РК с ответ�
 - Скачать акты в data/raw (только если их нет в кэше): `.venv\Scripts\python.exe -X utf8 -m legal_rag.fetch`
 - Собрать корпус и показать статистику: `.venv\Scripts\python.exe -X utf8 -m legal_rag.corpus`
 - Синхронизировать коллекцию Zilliz с корпусом: `.venv\Scripts\python.exe -X utf8 -m legal_rag.index`
+- Поиск из консоли: `.venv\Scripts\python.exe -X utf8 -m legal_rag.search "вопрос" --mode all`
