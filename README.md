@@ -13,6 +13,8 @@ exact article and paragraph.
   languages: 10,190 paragraphs, one chunk per paragraph (пункт / тармақ).
 - **Hybrid retrieval.** multilingual-e5 vectors in Zilliz Cloud and BM25, merged with reciprocal
   rank fusion and re-ranked by bge-reranker-v2-m3. Filters by code and language.
+- **Whole articles as context.** Search works on paragraphs, but the LLM also sees the other
+  paragraphs of the best articles, where the rates and exceptions often are.
 - **Citations that cannot be invented.** The LLM cites source numbers; the program turns them into
   «Трудовой кодекс РК, ст. 76, п. 2» from metadata. An answer without a valid source is refused.
 - **An agent** (LangGraph) that rewrites the question in legal terms, picks the code and searches
@@ -133,5 +135,6 @@ On Windows, run these with `.venv\Scripts\python.exe -X utf8`.
 ## Data access
 
 The fetcher checks robots.txt, waits between requests, caches every response and stops at the
-first refusal. It requests six documents in total. The downloaded texts are not in this repository.
+first refusal. It requests six documents in total. The full texts are not in this repository; the
+evaluation files and test fixtures contain short excerpts.
 The site forbids crawling for model training, so do not use this corpus for that.
