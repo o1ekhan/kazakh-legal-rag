@@ -1,100 +1,100 @@
-{"id": "q01-ru", "language": "ru", "question": "С какого возраста можно устроиться на работу?", "code_key": "labour", "articles": ["31"], "status": "draft"}
-{"id": "q01-kk", "language": "kk", "question": "Неше жастан бастап жұмысқа тұруға болады?", "code_key": "labour", "articles": ["31"], "status": "draft"}
-{"id": "q02-ru", "language": "ru", "question": "Какой максимальный испытательный срок могут поставить новому сотруднику?", "code_key": "labour", "articles": ["36"], "status": "draft"}
-{"id": "q02-kk", "language": "kk", "question": "Жаңа қызметкерге ең көбі қанша сынақ мерзімін қоюға болады?", "code_key": "labour", "articles": ["36"], "status": "draft"}
-{"id": "q03-ru", "language": "ru", "question": "За сколько нужно предупредить начальника, если я хочу уволиться сам?", "code_key": "labour", "articles": ["56"], "status": "draft"}
-{"id": "q03-kk", "language": "kk", "question": "Өз еркіммен жұмыстан шықсам, басшыға қанша уақыт бұрын ескертуім керек?", "code_key": "labour", "articles": ["56"], "status": "draft"}
-{"id": "q04-ru", "language": "ru", "question": "По каким причинам компания может уволить сотрудника?", "code_key": "labour", "articles": ["52"], "status": "draft"}
-{"id": "q04-kk", "language": "kk", "question": "Компания қызметкерді қандай себептермен жұмыстан шығара алады?", "code_key": "labour", "articles": ["52"], "status": "draft"}
-{"id": "q05-ru", "language": "ru", "question": "Сколько времени есть у работодателя, чтобы объявить выговор за проступок?", "code_key": "labour", "articles": ["66"], "status": "draft"}
-{"id": "q05-kk", "language": "kk", "question": "Жұмыс берушінің теріс қылық үшін сөгіс жариялауға қанша уақыты бар?", "code_key": "labour", "articles": ["66"], "status": "draft"}
-{"id": "q06-ru", "language": "ru", "question": "Сколько часов в неделю длится обычная рабочая неделя?", "code_key": "labour", "articles": ["68"], "status": "draft"}
-{"id": "q06-kk", "language": "kk", "question": "Әдеттегі жұмыс аптасы неше сағаттан аспауы керек?", "code_key": "labour", "articles": ["68"], "status": "draft"}
-{"id": "q07-ru", "language": "ru", "question": "Можно ли поставить беременную сотрудницу в ночную смену?", "code_key": "labour", "articles": ["76"], "status": "draft"}
-{"id": "q07-kk", "language": "kk", "question": "Жүкті қызметкерді түнгі ауысымға қоюға бола ма?", "code_key": "labour", "articles": ["76"], "status": "draft"}
-{"id": "q08-ru", "language": "ru", "question": "Сколько часов в день можно перерабатывать?", "code_key": "labour", "articles": ["78"], "status": "draft"}
-{"id": "q08-kk", "language": "kk", "question": "Күніне неше сағат артық жұмыс істеуге болады?", "code_key": "labour", "articles": ["78"], "status": "draft"}
-{"id": "q09-ru", "language": "ru", "question": "Сколько дней оплачиваемого отпуска положено в год?", "code_key": "labour", "articles": ["88"], "status": "draft"}
-{"id": "q09-kk", "language": "kk", "question": "Жылына неше күн ақылы демалыс беріледі?", "code_key": "labour", "articles": ["88"], "status": "draft"}
-{"id": "q10-ru", "language": "ru", "question": "Может ли начальник вызвать меня из отпуска на работу?", "code_key": "labour", "articles": ["95"], "status": "draft"}
-{"id": "q10-kk", "language": "kk", "question": "Басшы мені демалыстан жұмысқа шақырып ала ала ма?", "code_key": "labour", "articles": ["95"], "status": "draft"}
-{"id": "q11-ru", "language": "ru", "question": "До какого возраста ребёнка можно сидеть с ним дома, сохраняя рабочее место?", "code_key": "labour", "articles": ["100"], "status": "draft"}
-{"id": "q11-kk", "language": "kk", "question": "Жұмыс орнын сақтай отырып, бала неше жасқа толғанша үйде қарауға болады?", "code_key": "labour", "articles": ["100"], "status": "draft"}
-{"id": "q12-ru", "language": "ru", "question": "Как оплачивают выход на работу в праздник?", "code_key": "labour", "articles": ["109"], "status": "draft"}
-{"id": "q12-kk", "language": "kk", "question": "Мереке күні жұмысқа шыққаны үшін қалай төленеді?", "code_key": "labour", "articles": ["109"], "status": "draft"}
-{"id": "q13-ru", "language": "ru", "question": "Во сколько раз больше платят за переработку?", "code_key": "labour", "articles": ["108"], "status": "draft"}
-{"id": "q13-kk", "language": "kk", "question": "Артық істеген сағаттар үшін қанша есе көп төлейді?", "code_key": "labour", "articles": ["108"], "status": "draft"}
-{"id": "q14-ru", "language": "ru", "question": "Когда должны отдать все деньги после увольнения?", "code_key": "labour", "articles": ["113"], "status": "draft"}
-{"id": "q14-kk", "language": "kk", "question": "Жұмыстан шыққаннан кейін барлық ақшаны қашан беруі керек?", "code_key": "labour", "articles": ["113"], "status": "draft"}
-{"id": "q15-ru", "language": "ru", "question": "Как часто работодатель обязан платить зарплату?", "code_key": "labour", "articles": ["113"], "status": "draft"}
-{"id": "q15-kk", "language": "kk", "question": "Жұмыс беруші айлықты қаншалықты жиі төлеуге міндетті?", "code_key": "labour", "articles": ["113"], "status": "draft"}
-{"id": "q16-ru", "language": "ru", "question": "Какую часть зарплаты максимум могут удержать по исполнительным листам?", "code_key": "labour", "articles": ["115"], "status": "draft"}
-{"id": "q16-kk", "language": "kk", "question": "Атқару парақтары бойынша айлықтың ең көбі қанша бөлігін ұстап қалуға болады?", "code_key": "labour", "articles": ["115"], "status": "draft"}
-{"id": "q17-ru", "language": "ru", "question": "Какая компенсация положена, если меня сократили?", "code_key": "labour", "articles": ["131"], "status": "draft"}
-{"id": "q17-kk", "language": "kk", "question": "Мені қысқартса, қандай өтемақы төленеді?", "code_key": "labour", "articles": ["131"], "status": "draft"}
-{"id": "q18-ru", "language": "ru", "question": "Кто должен дать технику сотруднику, который работает из дома?", "code_key": "labour", "articles": ["138"], "status": "draft"}
-{"id": "q18-kk", "language": "kk", "question": "Үйден жұмыс істейтін қызметкерге техниканы кім беруі керек?", "code_key": "labour", "articles": ["138"], "status": "draft"}
-{"id": "q19-ru", "language": "ru", "question": "Сколько времени есть, чтобы оспорить увольнение?", "code_key": "labour", "articles": ["160"], "status": "draft"}
-{"id": "q19-kk", "language": "kk", "question": "Жұмыстан шығаруға шағымдануға қанша уақыт беріледі?", "code_key": "labour", "articles": ["160"], "status": "draft"}
-{"id": "q20-ru", "language": "ru", "question": "Сколько лет есть, чтобы подать иск по обычному спору?", "code_key": "civil_general", "articles": ["178"], "status": "draft"}
-{"id": "q20-kk", "language": "kk", "question": "Қарапайым дау бойынша сотқа жүгінуге неше жыл беріледі?", "code_key": "civil_general", "articles": ["178"], "status": "draft"}
-{"id": "q21-ru", "language": "ru", "question": "На какой максимальный срок можно выдать доверенность?", "code_key": "civil_general", "articles": ["168"], "status": "draft"}
-{"id": "q21-kk", "language": "kk", "question": "Сенімхатты ең ұзақ қанша мерзімге беруге болады?", "code_key": "civil_general", "articles": ["168"], "status": "draft"}
-{"id": "q22-ru", "language": "ru", "question": "Через сколько времени пропавшего человека суд признаёт безвестно отсутствующим?", "code_key": "civil_general", "articles": ["28"], "status": "draft"}
-{"id": "q22-kk", "language": "kk", "question": "Жоғалып кеткен адамды сот қанша уақыттан кейін хабар-ошарсыз кетті деп таниды?", "code_key": "civil_general", "articles": ["28"], "status": "draft"}
-{"id": "q23-ru", "language": "ru", "question": "Когда пропавшего человека могут объявить умершим?", "code_key": "civil_general", "articles": ["31"], "status": "draft"}
-{"id": "q23-kk", "language": "kk", "question": "Жоғалған адамды қашан қайтыс болған деп жариялауға болады?", "code_key": "civil_general", "articles": ["31"], "status": "draft"}
-{"id": "q24-ru", "language": "ru", "question": "Может ли десятилетний ребёнок сам что-то купить?", "code_key": "civil_general", "articles": ["23"], "status": "draft"}
-{"id": "q24-kk", "language": "kk", "question": "Он жасар бала өзі бірдеңе сатып ала ала ма?", "code_key": "civil_general", "articles": ["23"], "status": "draft"}
-{"id": "q25-ru", "language": "ru", "question": "Можно ли публиковать чужую фотографию без разрешения?", "code_key": "civil_general", "articles": ["145"], "status": "draft"}
-{"id": "q25-kk", "language": "kk", "question": "Басқа адамның суретін рұқсатсыз жариялауға бола ма?", "code_key": "civil_general", "articles": ["145"], "status": "draft"}
-{"id": "q26-ru", "language": "ru", "question": "Что будет, если договор подписали только для вида?", "code_key": "civil_general", "articles": ["160"], "status": "draft"}
-{"id": "q26-kk", "language": "kk", "question": "Шартқа тек көз алдау үшін қол қойылса, не болады?", "code_key": "civil_general", "articles": ["160"], "status": "draft"}
-{"id": "q27-ru", "language": "ru", "question": "Сколько лет нужно открыто пользоваться чужим домом, чтобы он стал моим?", "code_key": "civil_general", "articles": ["240"], "status": "draft"}
-{"id": "q27-kk", "language": "kk", "question": "Біреудің үйі менікі болуы үшін оны неше жыл ашық пайдалануым керек?", "code_key": "civil_general", "articles": ["240"], "status": "draft"}
-{"id": "q28-ru", "language": "ru", "question": "Я нашёл на улице чужой кошелёк, что я обязан сделать?", "code_key": "civil_general", "articles": ["245"], "status": "draft"}
-{"id": "q28-kk", "language": "kk", "question": "Көшеден біреудің әмиянын тауып алдым, не істеуге міндеттімін?", "code_key": "civil_general", "articles": ["245"], "status": "draft"}
-{"id": "q29-ru", "language": "ru", "question": "Может ли суд уменьшить слишком большой штраф по договору?", "code_key": "civil_general", "articles": ["297"], "status": "draft"}
-{"id": "q29-kk", "language": "kk", "question": "Шарт бойынша тым үлкен айыппұлды сот азайта ала ма?", "code_key": "civil_general", "articles": ["297"], "status": "draft"}
-{"id": "q30-ru", "language": "ru", "question": "Что считается задатком и как его оформить?", "code_key": "civil_general", "articles": ["337"], "status": "draft"}
-{"id": "q30-kk", "language": "kk", "question": "Кепілпұл деген не және ол қалай ресімделеді?", "code_key": "civil_general", "articles": ["337"], "status": "draft"}
-{"id": "q31-ru", "language": "ru", "question": "По каким требованиям срок давности не действует?", "code_key": "civil_general", "articles": ["187"], "status": "draft"}
-{"id": "q31-kk", "language": "kk", "question": "Талап қою мерзімі қандай жағдайларда қолданылмайды?", "code_key": "civil_general", "articles": ["187"], "status": "draft"}
-{"id": "q32-ru", "language": "ru", "question": "Возместят ли моральный вред, если вторая сторона нарушила договор?", "code_key": "civil_general", "articles": ["352"], "status": "draft"}
-{"id": "q32-kk", "language": "kk", "question": "Екінші тарап шартты бұзса, моральдық зиян өтеле ме?", "code_key": "civil_general", "articles": ["352"], "status": "draft"}
-{"id": "q33-ru", "language": "ru", "question": "Сколько процентов составляет НДС?", "code_key": "tax", "articles": ["503"], "status": "draft"}
-{"id": "q33-kk", "language": "kk", "question": "ҚҚС неше пайыз?", "code_key": "tax", "articles": ["503"], "status": "draft"}
-{"id": "q34-ru", "language": "ru", "question": "За какой период отчитываются по НДС?", "code_key": "tax", "articles": ["504"], "status": "draft"}
-{"id": "q34-kk", "language": "kk", "question": "ҚҚС бойынша салық кезеңі қандай?", "code_key": "tax", "articles": ["504"], "status": "draft"}
-{"id": "q35-ru", "language": "ru", "question": "До какого числа нужно заплатить НДС?", "code_key": "tax", "articles": ["506"], "status": "draft"}
-{"id": "q35-kk", "language": "kk", "question": "ҚҚС-ты қай күнге дейін төлеу керек?", "code_key": "tax", "articles": ["506"], "status": "draft"}
-{"id": "q36-ru", "language": "ru", "question": "Какой процент подоходного налога платит обычный человек со своих доходов?", "code_key": "tax", "articles": ["363"], "status": "draft"}
-{"id": "q36-kk", "language": "kk", "question": "Қарапайым адам табысынан неше пайыз табыс салығын төлейді?", "code_key": "tax", "articles": ["363"], "status": "draft"}
-{"id": "q37-ru", "language": "ru", "question": "Какой процент от прибыли платят компании?", "code_key": "tax", "articles": ["357"], "status": "draft"}
-{"id": "q37-kk", "language": "kk", "question": "Компаниялар пайдасынан неше пайыз салық төлейді?", "code_key": "tax", "articles": ["357"], "status": "draft"}
-{"id": "q38-ru", "language": "ru", "question": "Какая ставка социального налога?", "code_key": "tax", "articles": ["557"], "status": "draft"}
-{"id": "q38-kk", "language": "kk", "question": "Әлеуметтік салықтың мөлшерлемесі қандай?", "code_key": "tax", "articles": ["557"], "status": "draft"}
-{"id": "q39-ru", "language": "ru", "question": "Как налог на машину зависит от объёма двигателя?", "code_key": "tax", "articles": ["565"], "status": "draft"}
-{"id": "q39-kk", "language": "kk", "question": "Көлік салығы қозғалтқыш көлеміне қалай байланысты?", "code_key": "tax", "articles": ["565"], "status": "draft"}
-{"id": "q40-ru", "language": "ru", "question": "Кто может работать по упрощёнке?", "code_key": "tax", "articles": ["723"], "status": "draft"}
-{"id": "q40-kk", "language": "kk", "question": "Оңайлатылған декларация режимінде кім жұмыс істей алады?", "code_key": "tax", "articles": ["723"], "status": "draft"}
-{"id": "q41-ru", "language": "ru", "question": "Какой процент платят с дохода на упрощёнке?", "code_key": "tax", "articles": ["726"], "status": "draft"}
-{"id": "q41-kk", "language": "kk", "question": "Оңайлатылған режимде табыстан неше пайыз төленеді?", "code_key": "tax", "articles": ["726"], "status": "draft"}
-{"id": "q42-ru", "language": "ru", "question": "До какого числа сдавать упрощённую декларацию?", "code_key": "tax", "articles": ["727"], "status": "draft"}
-{"id": "q42-kk", "language": "kk", "question": "Оңайлатылған декларацияны қай күнге дейін тапсыру керек?", "code_key": "tax", "articles": ["727"], "status": "draft"}
-{"id": "q43-ru", "language": "ru", "question": "До какого срока сдавать декларацию о доходах и имуществе?", "code_key": "tax", "articles": ["418"], "status": "draft"}
-{"id": "q43-kk", "language": "kk", "question": "Табыс пен мүлік туралы декларацияны қай мерзімге дейін тапсыру керек?", "code_key": "tax", "articles": ["418"], "status": "draft"}
-{"id": "q44-ru", "language": "ru", "question": "Сколько налога платят за один игровой автомат?", "code_key": "tax", "articles": ["607"], "status": "draft"}
-{"id": "q44-kk", "language": "kk", "question": "Бір ойын автоматы үшін қанша салық төленеді?", "code_key": "tax", "articles": ["607"], "status": "draft"}
-{"id": "q45-ru", "language": "ru", "question": "За сколько прошлых лет налоговая может доначислить налоги?", "code_key": "tax", "articles": ["65"], "status": "draft"}
-{"id": "q45-kk", "language": "kk", "question": "Салық органы өткен неше жыл үшін салық қосып есептей алады?", "code_key": "tax", "articles": ["65"], "status": "draft"}
-{"id": "q46-ru", "language": "ru", "question": "Какой штраф за превышение скорости на 30 км/ч?", "code_key": null, "articles": [], "status": "draft"}
-{"id": "q46-kk", "language": "kk", "question": "Жылдамдықты 30 км/сағ асырғаны үшін айыппұл қанша?", "code_key": null, "articles": [], "status": "draft"}
+{"id": "q01-ru", "language": "ru", "question": "С какого возраста можно устроиться на работу?", "code_key": "labour", "articles": ["31"], "status": "approved"}
+{"id": "q01-kk", "language": "kk", "question": "Неше жастан бастап жұмысқа тұруға болады?", "code_key": "labour", "articles": ["31"], "status": "approved"}
+{"id": "q02-ru", "language": "ru", "question": "Какой максимальный испытательный срок могут поставить новому сотруднику?", "code_key": "labour", "articles": ["36"], "status": "approved"}
+{"id": "q02-kk", "language": "kk", "question": "Жаңа қызметкерге ең көбі қанша сынақ мерзімін қоюға болады?", "code_key": "labour", "articles": ["36"], "status": "approved"}
+{"id": "q03-ru", "language": "ru", "question": "За сколько нужно предупредить начальника, если я хочу уволиться сам?", "code_key": "labour", "articles": ["56"], "status": "approved"}
+{"id": "q03-kk", "language": "kk", "question": "Өз еркіммен жұмыстан шықсам, басшыға қанша уақыт бұрын ескертуім керек?", "code_key": "labour", "articles": ["56"], "status": "approved"}
+{"id": "q04-ru", "language": "ru", "question": "По каким причинам компания может уволить сотрудника?", "code_key": "labour", "articles": ["52"], "status": "approved"}
+{"id": "q04-kk", "language": "kk", "question": "Компания қызметкерді қандай себептермен жұмыстан шығара алады?", "code_key": "labour", "articles": ["52"], "status": "approved"}
+{"id": "q05-ru", "language": "ru", "question": "Сколько времени есть у работодателя, чтобы объявить выговор за проступок?", "code_key": "labour", "articles": ["66"], "status": "approved"}
+{"id": "q05-kk", "language": "kk", "question": "Жұмыс берушінің теріс қылық үшін сөгіс жариялауға қанша уақыты бар?", "code_key": "labour", "articles": ["66"], "status": "approved"}
+{"id": "q06-ru", "language": "ru", "question": "Сколько часов в неделю длится обычная рабочая неделя?", "code_key": "labour", "articles": ["68"], "status": "approved"}
+{"id": "q06-kk", "language": "kk", "question": "Әдеттегі жұмыс аптасы неше сағаттан аспауы керек?", "code_key": "labour", "articles": ["68"], "status": "approved"}
+{"id": "q07-ru", "language": "ru", "question": "Можно ли поставить беременную сотрудницу в ночную смену?", "code_key": "labour", "articles": ["76"], "status": "approved"}
+{"id": "q07-kk", "language": "kk", "question": "Жүкті қызметкерді түнгі ауысымға қоюға бола ма?", "code_key": "labour", "articles": ["76"], "status": "approved"}
+{"id": "q08-ru", "language": "ru", "question": "Сколько часов в день можно перерабатывать?", "code_key": "labour", "articles": ["78"], "status": "approved"}
+{"id": "q08-kk", "language": "kk", "question": "Күніне неше сағат артық жұмыс істеуге болады?", "code_key": "labour", "articles": ["78"], "status": "approved"}
+{"id": "q09-ru", "language": "ru", "question": "Сколько дней оплачиваемого отпуска положено в год?", "code_key": "labour", "articles": ["88"], "status": "approved"}
+{"id": "q09-kk", "language": "kk", "question": "Жылына неше күн ақылы демалыс беріледі?", "code_key": "labour", "articles": ["88"], "status": "approved"}
+{"id": "q10-ru", "language": "ru", "question": "Может ли начальник вызвать меня из отпуска на работу?", "code_key": "labour", "articles": ["95"], "status": "approved"}
+{"id": "q10-kk", "language": "kk", "question": "Басшы мені демалыстан жұмысқа шақырып ала ала ма?", "code_key": "labour", "articles": ["95"], "status": "approved"}
+{"id": "q11-ru", "language": "ru", "question": "До какого возраста ребёнка можно сидеть с ним дома, сохраняя рабочее место?", "code_key": "labour", "articles": ["100"], "status": "approved"}
+{"id": "q11-kk", "language": "kk", "question": "Жұмыс орнын сақтай отырып, бала неше жасқа толғанша үйде қарауға болады?", "code_key": "labour", "articles": ["100"], "status": "approved"}
+{"id": "q12-ru", "language": "ru", "question": "Как оплачивают выход на работу в праздник?", "code_key": "labour", "articles": ["109"], "status": "approved"}
+{"id": "q12-kk", "language": "kk", "question": "Мереке күні жұмысқа шыққаны үшін қалай төленеді?", "code_key": "labour", "articles": ["109"], "status": "approved"}
+{"id": "q13-ru", "language": "ru", "question": "Во сколько раз больше платят за переработку?", "code_key": "labour", "articles": ["108"], "status": "approved"}
+{"id": "q13-kk", "language": "kk", "question": "Артық істеген сағаттар үшін қанша есе көп төлейді?", "code_key": "labour", "articles": ["108"], "status": "approved"}
+{"id": "q14-ru", "language": "ru", "question": "Когда должны отдать все деньги после увольнения?", "code_key": "labour", "articles": ["113"], "status": "approved"}
+{"id": "q14-kk", "language": "kk", "question": "Жұмыстан шыққаннан кейін барлық ақшаны қашан беруі керек?", "code_key": "labour", "articles": ["113"], "status": "approved"}
+{"id": "q15-ru", "language": "ru", "question": "Как часто работодатель обязан платить зарплату?", "code_key": "labour", "articles": ["113"], "status": "approved"}
+{"id": "q15-kk", "language": "kk", "question": "Жұмыс беруші айлықты қаншалықты жиі төлеуге міндетті?", "code_key": "labour", "articles": ["113"], "status": "approved"}
+{"id": "q16-ru", "language": "ru", "question": "Какую часть зарплаты максимум могут удержать по исполнительным листам?", "code_key": "labour", "articles": ["115"], "status": "approved"}
+{"id": "q16-kk", "language": "kk", "question": "Атқару парақтары бойынша айлықтың ең көбі қанша бөлігін ұстап қалуға болады?", "code_key": "labour", "articles": ["115"], "status": "approved"}
+{"id": "q17-ru", "language": "ru", "question": "Какая компенсация положена, если меня сократили?", "code_key": "labour", "articles": ["131"], "status": "approved"}
+{"id": "q17-kk", "language": "kk", "question": "Мені қысқартса, қандай өтемақы төленеді?", "code_key": "labour", "articles": ["131"], "status": "approved"}
+{"id": "q18-ru", "language": "ru", "question": "Кто должен дать технику сотруднику, который работает из дома?", "code_key": "labour", "articles": ["138"], "status": "approved"}
+{"id": "q18-kk", "language": "kk", "question": "Үйден жұмыс істейтін қызметкерге техниканы кім беруі керек?", "code_key": "labour", "articles": ["138"], "status": "approved"}
+{"id": "q19-ru", "language": "ru", "question": "Сколько времени есть, чтобы оспорить увольнение?", "code_key": "labour", "articles": ["160"], "status": "approved"}
+{"id": "q19-kk", "language": "kk", "question": "Жұмыстан шығаруға шағымдануға қанша уақыт беріледі?", "code_key": "labour", "articles": ["160"], "status": "approved"}
+{"id": "q20-ru", "language": "ru", "question": "Сколько лет есть, чтобы подать иск по обычному спору?", "code_key": "civil_general", "articles": ["178"], "status": "approved"}
+{"id": "q20-kk", "language": "kk", "question": "Қарапайым дау бойынша сотқа жүгінуге неше жыл беріледі?", "code_key": "civil_general", "articles": ["178"], "status": "approved"}
+{"id": "q21-ru", "language": "ru", "question": "На какой максимальный срок можно выдать доверенность?", "code_key": "civil_general", "articles": ["168"], "status": "approved"}
+{"id": "q21-kk", "language": "kk", "question": "Сенімхатты ең ұзақ қанша мерзімге беруге болады?", "code_key": "civil_general", "articles": ["168"], "status": "approved"}
+{"id": "q22-ru", "language": "ru", "question": "Через сколько времени пропавшего человека суд признаёт безвестно отсутствующим?", "code_key": "civil_general", "articles": ["28"], "status": "approved"}
+{"id": "q22-kk", "language": "kk", "question": "Жоғалып кеткен адамды сот қанша уақыттан кейін хабар-ошарсыз кетті деп таниды?", "code_key": "civil_general", "articles": ["28"], "status": "approved"}
+{"id": "q23-ru", "language": "ru", "question": "Когда пропавшего человека могут объявить умершим?", "code_key": "civil_general", "articles": ["31"], "status": "approved"}
+{"id": "q23-kk", "language": "kk", "question": "Жоғалған адамды қашан қайтыс болған деп жариялауға болады?", "code_key": "civil_general", "articles": ["31"], "status": "approved"}
+{"id": "q24-ru", "language": "ru", "question": "Может ли десятилетний ребёнок сам что-то купить?", "code_key": "civil_general", "articles": ["23"], "status": "approved"}
+{"id": "q24-kk", "language": "kk", "question": "Он жасар бала өзі бірдеңе сатып ала ала ма?", "code_key": "civil_general", "articles": ["23"], "status": "approved"}
+{"id": "q25-ru", "language": "ru", "question": "Можно ли публиковать чужую фотографию без разрешения?", "code_key": "civil_general", "articles": ["145"], "status": "approved"}
+{"id": "q25-kk", "language": "kk", "question": "Басқа адамның суретін рұқсатсыз жариялауға бола ма?", "code_key": "civil_general", "articles": ["145"], "status": "approved"}
+{"id": "q26-ru", "language": "ru", "question": "Что будет, если договор подписали только для вида?", "code_key": "civil_general", "articles": ["160"], "status": "approved"}
+{"id": "q26-kk", "language": "kk", "question": "Шартқа тек көз алдау үшін қол қойылса, не болады?", "code_key": "civil_general", "articles": ["160"], "status": "approved"}
+{"id": "q27-ru", "language": "ru", "question": "Сколько лет нужно открыто пользоваться чужим домом, чтобы он стал моим?", "code_key": "civil_general", "articles": ["240"], "status": "approved"}
+{"id": "q27-kk", "language": "kk", "question": "Біреудің үйі менікі болуы үшін оны неше жыл ашық пайдалануым керек?", "code_key": "civil_general", "articles": ["240"], "status": "approved"}
+{"id": "q28-ru", "language": "ru", "question": "Я нашёл на улице чужой кошелёк, что я обязан сделать?", "code_key": "civil_general", "articles": ["245"], "status": "approved"}
+{"id": "q28-kk", "language": "kk", "question": "Көшеден біреудің әмиянын тауып алдым, не істеуге міндеттімін?", "code_key": "civil_general", "articles": ["245"], "status": "approved"}
+{"id": "q29-ru", "language": "ru", "question": "Может ли суд уменьшить слишком большой штраф по договору?", "code_key": "civil_general", "articles": ["297"], "status": "approved"}
+{"id": "q29-kk", "language": "kk", "question": "Шарт бойынша тым үлкен айыппұлды сот азайта ала ма?", "code_key": "civil_general", "articles": ["297"], "status": "approved"}
+{"id": "q30-ru", "language": "ru", "question": "Что считается задатком и как его оформить?", "code_key": "civil_general", "articles": ["337"], "status": "approved"}
+{"id": "q30-kk", "language": "kk", "question": "Кепілпұл деген не және ол қалай ресімделеді?", "code_key": "civil_general", "articles": ["337"], "status": "approved"}
+{"id": "q31-ru", "language": "ru", "question": "По каким требованиям срок давности не действует?", "code_key": "civil_general", "articles": ["187"], "status": "approved"}
+{"id": "q31-kk", "language": "kk", "question": "Талап қою мерзімі қандай жағдайларда қолданылмайды?", "code_key": "civil_general", "articles": ["187"], "status": "approved"}
+{"id": "q32-ru", "language": "ru", "question": "Возместят ли моральный вред, если вторая сторона нарушила договор?", "code_key": "civil_general", "articles": ["352"], "status": "approved"}
+{"id": "q32-kk", "language": "kk", "question": "Екінші тарап шартты бұзса, моральдық зиян өтеле ме?", "code_key": "civil_general", "articles": ["352"], "status": "approved"}
+{"id": "q33-ru", "language": "ru", "question": "Сколько процентов составляет НДС?", "code_key": "tax", "articles": ["503"], "status": "approved"}
+{"id": "q33-kk", "language": "kk", "question": "ҚҚС неше пайыз?", "code_key": "tax", "articles": ["503"], "status": "approved"}
+{"id": "q34-ru", "language": "ru", "question": "За какой период отчитываются по НДС?", "code_key": "tax", "articles": ["504"], "status": "approved"}
+{"id": "q34-kk", "language": "kk", "question": "ҚҚС бойынша салық кезеңі қандай?", "code_key": "tax", "articles": ["504"], "status": "approved"}
+{"id": "q35-ru", "language": "ru", "question": "До какого числа нужно заплатить НДС?", "code_key": "tax", "articles": ["506"], "status": "approved"}
+{"id": "q35-kk", "language": "kk", "question": "ҚҚС-ты қай күнге дейін төлеу керек?", "code_key": "tax", "articles": ["506"], "status": "approved"}
+{"id": "q36-ru", "language": "ru", "question": "Какой процент подоходного налога платит обычный человек со своих доходов?", "code_key": "tax", "articles": ["363"], "status": "approved"}
+{"id": "q36-kk", "language": "kk", "question": "Қарапайым адам табысынан неше пайыз табыс салығын төлейді?", "code_key": "tax", "articles": ["363"], "status": "approved"}
+{"id": "q37-ru", "language": "ru", "question": "Какой процент от прибыли платят компании?", "code_key": "tax", "articles": ["357"], "status": "approved"}
+{"id": "q37-kk", "language": "kk", "question": "Компаниялар пайдасынан неше пайыз салық төлейді?", "code_key": "tax", "articles": ["357"], "status": "approved"}
+{"id": "q38-ru", "language": "ru", "question": "Какая ставка социального налога?", "code_key": "tax", "articles": ["557"], "status": "approved"}
+{"id": "q38-kk", "language": "kk", "question": "Әлеуметтік салықтың мөлшерлемесі қандай?", "code_key": "tax", "articles": ["557"], "status": "approved"}
+{"id": "q39-ru", "language": "ru", "question": "Как налог на машину зависит от объёма двигателя?", "code_key": "tax", "articles": ["565"], "status": "approved"}
+{"id": "q39-kk", "language": "kk", "question": "Көлік салығы қозғалтқыш көлеміне қалай байланысты?", "code_key": "tax", "articles": ["565"], "status": "approved"}
+{"id": "q40-ru", "language": "ru", "question": "Кто может работать по упрощёнке?", "code_key": "tax", "articles": ["723"], "status": "approved"}
+{"id": "q40-kk", "language": "kk", "question": "Оңайлатылған декларация режимінде кім жұмыс істей алады?", "code_key": "tax", "articles": ["723"], "status": "approved"}
+{"id": "q41-ru", "language": "ru", "question": "Какой процент платят с дохода на упрощёнке?", "code_key": "tax", "articles": ["726"], "status": "approved"}
+{"id": "q41-kk", "language": "kk", "question": "Оңайлатылған режимде табыстан неше пайыз төленеді?", "code_key": "tax", "articles": ["726"], "status": "approved"}
+{"id": "q42-ru", "language": "ru", "question": "До какого числа сдавать упрощённую декларацию?", "code_key": "tax", "articles": ["727"], "status": "approved"}
+{"id": "q42-kk", "language": "kk", "question": "Оңайлатылған декларацияны қай күнге дейін тапсыру керек?", "code_key": "tax", "articles": ["727"], "status": "approved"}
+{"id": "q43-ru", "language": "ru", "question": "До какого срока сдавать декларацию о доходах и имуществе?", "code_key": "tax", "articles": ["418"], "status": "approved"}
+{"id": "q43-kk", "language": "kk", "question": "Табыс пен мүлік туралы декларацияны қай мерзімге дейін тапсыру керек?", "code_key": "tax", "articles": ["418"], "status": "approved"}
+{"id": "q44-ru", "language": "ru", "question": "Сколько налога платят за один игровой автомат?", "code_key": "tax", "articles": ["607"], "status": "approved"}
+{"id": "q44-kk", "language": "kk", "question": "Бір ойын автоматы үшін қанша салық төленеді?", "code_key": "tax", "articles": ["607"], "status": "approved"}
+{"id": "q45-ru", "language": "ru", "question": "За сколько прошлых лет налоговая может доначислить налоги?", "code_key": "tax", "articles": ["65"], "status": "approved"}
+{"id": "q45-kk", "language": "kk", "question": "Салық органы өткен неше жыл үшін салық қосып есептей алады?", "code_key": "tax", "articles": ["65"], "status": "approved"}
+{"id": "q46-ru", "language": "ru", "question": "Какой штраф за превышение скорости на 30 км/ч?", "code_key": null, "articles": [], "status": "approved"}
+{"id": "q46-kk", "language": "kk", "question": "Жылдамдықты 30 км/сағ асырғаны үшін айыппұл қанша?", "code_key": null, "articles": [], "status": "approved"}
 {"id": "q47-ru", "language": "ru", "question": "Как разделить квартиру при разводе?", "code_key": null, "articles": [], "status": "rejected"}
 {"id": "q47-kk", "language": "kk", "question": "Ажырасқанда пәтер қалай бөлінеді?", "code_key": null, "articles": [], "status": "rejected"}
-{"id": "q48-ru", "language": "ru", "question": "Во сколько лет мужчины выходят на пенсию?", "code_key": null, "articles": [], "status": "draft"}
-{"id": "q48-kk", "language": "kk", "question": "Ер адамдар зейнетке неше жаста шығады?", "code_key": null, "articles": [], "status": "draft"}
-{"id": "q49-ru", "language": "ru", "question": "Какое наказание грозит за кражу?", "code_key": null, "articles": [], "status": "draft"}
-{"id": "q49-kk", "language": "kk", "question": "Ұрлық үшін қандай жаза қолданылады?", "code_key": null, "articles": [], "status": "draft"}
-{"id": "q50-ru", "language": "ru", "question": "Как получить загранпаспорт?", "code_key": null, "articles": [], "status": "draft"}
-{"id": "q50-kk", "language": "kk", "question": "Шетелдік паспортты қалай алуға болады?", "code_key": null, "articles": [], "status": "draft"}
+{"id": "q48-ru", "language": "ru", "question": "Во сколько лет мужчины выходят на пенсию?", "code_key": null, "articles": [], "status": "approved"}
+{"id": "q48-kk", "language": "kk", "question": "Ер адамдар зейнетке неше жаста шығады?", "code_key": null, "articles": [], "status": "approved"}
+{"id": "q49-ru", "language": "ru", "question": "Какое наказание грозит за кражу?", "code_key": null, "articles": [], "status": "approved"}
+{"id": "q49-kk", "language": "kk", "question": "Ұрлық үшін қандай жаза қолданылады?", "code_key": null, "articles": [], "status": "approved"}
+{"id": "q50-ru", "language": "ru", "question": "Как получить загранпаспорт?", "code_key": null, "articles": [], "status": "approved"}
+{"id": "q50-kk", "language": "kk", "question": "Шетелдік паспортты қалай алуға болады?", "code_key": null, "articles": [], "status": "approved"}

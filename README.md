@@ -44,14 +44,14 @@ The baseline RAG skips the agent steps and answers after a single search.
 
 ## Results
 
-Preliminary: the labels were drafted by an LLM and **have not been reviewed by a person yet**, and
+The questions and labels were drafted by an LLM and then reviewed by the author of the project, and
 a few search settings were chosen on the same questions. Treat the numbers as a development signal.
 
 | Retrieval mode (90 questions) | Recall@5 | MRR@10 | MRR, Russian | MRR, Kazakh |
 |---|---|---|---|---|
-| Dense | 0.856 | 0.717 | 0.790 | 0.645 |
+| Dense | 0.856 | 0.738 | 0.787 | 0.689 |
 | BM25 | 0.511 | 0.353 | 0.314 | 0.392 |
-| Hybrid | 0.867 | 0.693 | 0.753 | 0.632 |
+| Hybrid | 0.856 | 0.694 | 0.752 | 0.636 |
 | Hybrid + reranker | **0.933** | **0.846** | 0.878 | 0.815 |
 
 | Answers (98 questions, gpt-6-luna) | Baseline RAG | Agent |
