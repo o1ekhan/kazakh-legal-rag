@@ -14,4 +14,4 @@ class RagPipeline:
 
     def ask(self, question: str, codes: tuple[str, ...] = ()) -> Answer:
         hits = self.retriever.search(question, SOURCES_PER_ANSWER, codes, mode=self.mode)
-        return answer_question(self.llm, question, hits)
+        return answer_question(self.llm, question, self.retriever.with_context(hits))

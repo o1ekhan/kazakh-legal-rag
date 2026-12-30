@@ -54,7 +54,16 @@ a few search settings were chosen on the same questions. Treat the numbers as a 
 | Hybrid | 0.867 | 0.693 | 0.753 | 0.632 |
 | Hybrid + reranker | **0.933** | **0.846** | 0.878 | 0.815 |
 
-Answer quality and the comparison of the agent with the baseline have not been measured yet.
+| Answers (98 questions, gpt-6-luna) | Baseline RAG | Agent |
+|---|---|---|
+| Expected article cited (recall) | 0.922 | 0.967 |
+| Citation precision | 0.864 | 0.851 |
+| Wrongly refused, of 90 answerable | 4 | 0 |
+| Correctly refused, of 8 unanswerable | 7 | 6 |
+| LLM calls per question | 1 | 3 |
+
+The agent recovers questions the first search misses, at three times the calls; the difference is
+only a few questions. Citations are checked by article, not whether the wording is right.
 Method, ablations and typical errors: [docs/EVAL.md](docs/EVAL.md) (in Russian).
 
 ## Setup

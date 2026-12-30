@@ -31,6 +31,9 @@ class FakeRetriever:
         self.calls.append((question, list(codes)))
         return [CHUNK]
 
+    def with_context(self, hits):
+        return hits
+
 
 @pytest.fixture
 def retriever(monkeypatch):

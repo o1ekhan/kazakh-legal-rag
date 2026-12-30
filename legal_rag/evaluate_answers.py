@@ -9,8 +9,10 @@ from __future__ import annotations
 
 import argparse
 import json
+import threading
 import time
 from collections.abc import Callable, Sequence
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from statistics import mean
 
@@ -30,6 +32,24 @@ class CountingLLM:
     def complete(self, system: str, user: str) -> str:
         self.calls += 1
         return self.llm.complete(system, user)
+
+
+class SharedRetriever:
+    """Lets parallel workers use one retriever: the models on the GPU take turns."""
+
+    def __init__(self, retriever) -> None:
+        self.retriever, self.lock = retriever, threading.Lock()
+
+    def search(self, *args, **kwargs) -> list[dict]:
+        with self.lock:
+            return self.retriever.search(*args, **kwargs)
+
+    def rerank(self, *args, **kwargs) -> list[dict]:
+        with self.lock:
+            return self.retriever.rerank(*args, **kwargs)
+
+    def with_context(self, hits: Sequence[dict]) -> list[dict]:
+        return self.retriever.with_context(hits)
 
 
 def score(question: dict, cited: Sequence[tuple[str, str]], refused: bool) -> dict:
@@ -79,6 +99,9 @@ def main() -> None:
     parser.add_argument("--pipelines", nargs="+", choices=PIPELINES, default=list(PIPELINES))
     parser.add_argument("--mode", choices=MODES, default="rerank")
     parser.add_argument("--limit", type=int, help="only the first N questions")
+    parser.add_argument(
+        "--workers", type=int, default=1, help="parallel questions; timings then include waiting"
+    )
     parser.add_argument("--output-dir", type=Path, default=Path("data/eval"))
     args = parser.parse_args()
 
@@ -92,26 +115,35 @@ def main() -> None:
     from legal_rag.rag import RagPipeline
     from legal_rag.retrieval import load_retriever
 
-    retriever = load_retriever(reranker=args.mode == "rerank")
+    retriever = SharedRetriever(load_retriever(reranker=args.mode == "rerank"))
+    chat = ChatModel(settings)
     model = settings.model.replace("/", "_").replace(":", "_")
     for name in args.pipelines:
-        llm = CountingLLM(ChatModel(settings))
-        pipeline = {"rag": RagPipeline, "agent": LegalAgent}[name](retriever, llm, args.mode)
+        pipeline = {"rag": RagPipeline, "agent": LegalAgent}[name]
+
+        def ask(question: dict, pipeline=pipeline) -> dict:
+            llm = CountingLLM(chat)
+            return predict(question, pipeline(retriever, llm, args.mode).ask, llm)
+
         path = args.output_dir / f"answers_{name}_{args.mode}_{model}.jsonl"
         saved = {}
         if path.exists():
             with path.open(encoding="utf-8") as file:
                 saved = {row["id"]: row for row in map(json.loads, file)}
+        missing = [q for q in questions if saved.get(q["id"], {}).get("question") != q["question"]]
+        with (
+            path.open("a", encoding="utf-8", newline="\n") as file,
+            ThreadPoolExecutor(args.workers) as pool,
+        ):
+            for row in pool.map(ask, missing):
+                saved[row["id"]] = row
+                file.write(json.dumps(row, ensure_ascii=False) + "\n")
+                file.flush()
         rows = []
-        with path.open("a", encoding="utf-8", newline="\n") as file:
-            for question in questions:
-                row = saved.get(question["id"])
-                if row is None or row["question"] != question["question"]:
-                    row = predict(question, pipeline.ask, llm)
-                    file.write(json.dumps(row, ensure_ascii=False) + "\n")
-                    file.flush()
-                cited = [tuple(item) for item in row["cited"]]
-                rows.append({**row, "scores": score(question, cited, row["refused"])})
+        for question in questions:
+            row = saved[question["id"]]
+            cited = [tuple(item) for item in row["cited"]]
+            rows.append({**row, "scores": score(question, cited, row["refused"])})
         for language in ("all", "ru", "kk"):
             group = [r for r in rows if language == "all" or r["id"].endswith(language)]
             if group:

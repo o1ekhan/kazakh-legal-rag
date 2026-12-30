@@ -147,6 +147,17 @@ def test_rerank_merges_results_of_several_searches():
     assert merged[0]["text"] == retriever.chunks["tax:ru:4:1"]["text"]
 
 
+def test_context_adds_neighbouring_paragraphs_in_the_order_of_the_law(monkeypatch):
+    chunks = [chunk(f"tax:ru:{a}:{p}", f"{a}.{p}" * 10) for a in "1234" for p in "123"]
+    retriever = Retriever(chunks, FakeEmbedder(), FakeStore([]), BM25Index(chunks))
+    hits = [{**chunks[i], "matched_text": "part"} for i in (1, 3, 6, 9)]
+    found = [h["chunk_id"][7:] for h in retriever.with_context(hits)]
+    assert found == ["1:1", "1:2", "1:3", "2:1", "2:2", "2:3", "3:1", "3:2", "3:3", "4:1"]
+    monkeypatch.setattr("legal_rag.retrieval.CONTEXT_CHARS", 30)
+    assert len(retriever.with_context(hits)) == 5
+    assert retriever.with_context([]) == []
+
+
 def test_unknown_mode():
     with pytest.raises(ValueError):
         make()[0].search("x", mode="magic")

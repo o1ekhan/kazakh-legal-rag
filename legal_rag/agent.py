@@ -123,7 +123,8 @@ class LegalAgent:
         if state["searches"] >= MAX_SEARCHES:
             return {"sufficient": True}
         if state["hits"]:
-            prompt = build_prompt(state["question"], state["hits"])
+            sources = self.retriever.with_context(state["hits"])
+            prompt = build_prompt(state["question"], sources)
             reply = parse_json(self.llm.complete(GRADE, prompt))
             if reply.get("sufficient") is not False:
                 return {"sufficient": True}
@@ -137,7 +138,8 @@ class LegalAgent:
         return "respond" if state["sufficient"] else "retrieve"
 
     def _respond(self, state: State) -> State:
-        return {"answer": answer_question(self.llm, state["question"], state["hits"])}
+        sources = self.retriever.with_context(state["hits"])
+        return {"answer": answer_question(self.llm, state["question"], sources)}
 
     def run(self, question: str) -> State:
         return self.graph.invoke({"question": question})

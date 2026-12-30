@@ -90,8 +90,8 @@
 {"id": "q45-kk", "language": "kk", "question": "Салық органы өткен неше жыл үшін салық қосып есептей алады?", "code_key": "tax", "articles": ["65"], "status": "draft"}
 {"id": "q46-ru", "language": "ru", "question": "Какой штраф за превышение скорости на 30 км/ч?", "code_key": null, "articles": [], "status": "draft"}
 {"id": "q46-kk", "language": "kk", "question": "Жылдамдықты 30 км/сағ асырғаны үшін айыппұл қанша?", "code_key": null, "articles": [], "status": "draft"}
-{"id": "q47-ru", "language": "ru", "question": "Как разделить квартиру при разводе?", "code_key": null, "articles": [], "status": "draft"}
-{"id": "q47-kk", "language": "kk", "question": "Ажырасқанда пәтер қалай бөлінеді?", "code_key": null, "articles": [], "status": "draft"}
+{"id": "q47-ru", "language": "ru", "question": "Как разделить квартиру при разводе?", "code_key": null, "articles": [], "status": "rejected"}
+{"id": "q47-kk", "language": "kk", "question": "Ажырасқанда пәтер қалай бөлінеді?", "code_key": null, "articles": [], "status": "rejected"}
 {"id": "q48-ru", "language": "ru", "question": "Во сколько лет мужчины выходят на пенсию?", "code_key": null, "articles": [], "status": "draft"}
 {"id": "q48-kk", "language": "kk", "question": "Ер адамдар зейнетке неше жаста шығады?", "code_key": null, "articles": [], "status": "draft"}
 {"id": "q49-ru", "language": "ru", "question": "Какое наказание грозит за кражу?", "code_key": null, "articles": [], "status": "draft"}

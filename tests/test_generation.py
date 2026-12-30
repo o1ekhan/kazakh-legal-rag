@@ -61,6 +61,13 @@ def test_citation_brackets_of_different_models_are_understood(marker):
     assert not answer.refused
 
 
+def test_range_of_sources_is_expanded():
+    hits = [hit("1"), hit("2"), hit("3")]
+    answer = answer_question(FakeLLM("Верно [1–2]. Да [3]."), "Вопрос?", hits)
+    assert [c.chunk_id.split(":")[2] for c in answer.citations] == ["1", "2", "3"]
+    assert "–" not in answer.text
+
+
 def test_unknown_source_number_is_removed():
     answer = answer_question(FakeLLM("Верно [1]. Неверно [9]."), "Вопрос?", [hit("1")])
     assert answer.text == "Верно (Трудовой кодекс РК, ст. 1, п. 1). Неверно."
@@ -74,7 +81,7 @@ def test_no_hits_refuses_without_calling_the_model():
 
 
 def test_huge_paragraph_is_reduced_to_the_matched_passage():
-    text = "1. Понятия:\n" + "\n".join(f"{i}) понятие {i};" for i in range(1000))
+    text = "1. Понятия:\n" + "\n".join(f"{i}) понятие {i};" for i in range(2000))
     assert len(text) > MAX_SOURCE_CHARS
     prompt = build_prompt("Вопрос?", [hit("1", text=text, matched="500) понятие 500;")])
     assert "1. Понятия:\n[…]\n500) понятие 500;" in prompt

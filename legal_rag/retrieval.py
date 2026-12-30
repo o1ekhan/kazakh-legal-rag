@@ -15,6 +15,9 @@ RERANK_CANDIDATES = 20
 RRF_K = 60
 # With equal weights BM25 drags good dense results down on colloquial questions.
 BM25_WEIGHT = 0.25
+# How much neighbouring text the best articles may add to the context of the model.
+CONTEXT_ARTICLES = 3
+CONTEXT_CHARS = 15000
 CODE_KEYS = tuple(source.key for source in SOURCES)
 
 
@@ -71,6 +74,10 @@ def reciprocal_rank_fusion(
     return [{**hits[key], "score": scores[key]} for key in ordered]
 
 
+def _article(chunk: dict) -> tuple[str, ...]:
+    return chunk["code_key"], chunk["code_language"], chunk["article_number"]
+
+
 class Retriever:
     def __init__(
         self,
@@ -82,6 +89,9 @@ class Retriever:
         bm25_weight: float = BM25_WEIGHT,
     ) -> None:
         self.chunks = {chunk["chunk_id"]: chunk for chunk in chunks}
+        self.articles: dict[tuple[str, ...], list[dict]] = {}
+        for chunk in chunks:
+            self.articles.setdefault(_article(chunk), []).append(chunk)
         self.embedder, self.store, self.lexical = embedder, store, lexical
         self.reranker = reranker
         self.bm25_weight = bm25_weight
@@ -130,6 +140,29 @@ class Retriever:
             {**self.chunks[h["chunk_id"]], "matched_text": h["text"], "score": h["score"]}
             for h in hits[:limit]
         ]
+
+    def with_context(self, hits: Sequence[dict]) -> list[dict]:
+        """Add the other paragraphs of the best articles, in the order of the law.
+
+        A rule and its exceptions or rates are often in neighbouring paragraphs, and
+        only one of them resembles the question.
+        """
+        groups: dict[tuple[str, ...], dict[str, dict]] = {}
+        for hit in hits:
+            groups.setdefault(_article(hit), {})[hit["chunk_id"]] = hit
+        room = CONTEXT_CHARS
+        result = []
+        for number, (article, found) in enumerate(groups.items()):
+            if number >= CONTEXT_ARTICLES:
+                result.extend(found.values())
+                continue
+            for chunk in self.articles[article]:
+                if chunk["chunk_id"] in found:
+                    result.append(found[chunk["chunk_id"]])
+                elif len(chunk["text"]) <= room:
+                    room -= len(chunk["text"])
+                    result.append({**chunk, "matched_text": chunk["text"]})
+        return result
 
     def rerank(self, question: str, hits: Sequence[dict]) -> list[dict]:
         """Order the results of several searches by relevance to one question."""

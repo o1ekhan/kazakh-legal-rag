@@ -29,6 +29,9 @@ class FakeRetriever:
         self.calls.append((question, tuple(codes), language))
         return self.results.get(question, [])
 
+    def with_context(self, hits):
+        return hits
+
 
 class ScriptedLLM:
     def __init__(self, *replies):
